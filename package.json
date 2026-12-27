@@ -1,0 +1,21 @@
+{
+  "name": "hih-voiceconnect",
+  "version": "1.0.0",
+  "description": "Multilingual healthcare information voice assistant for Haitian Integrated Health",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "openai": "^7.82.1",
+    "twilio": "^6.4.1",
+    "ws": "^8.23.4"
+  }
+}
